@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0027/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5c0027/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上老君外日用妙經
+  date: '2015-08-29 00:16:52.655098'
+  source:
+    repository: kanripo
+    path: KR5c0027
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0027_000-CK-KZ-jye.yaml, hash: 'sha256:bde2891e472bb6e51c89834c3ffff09a40fa9ac67c2d57ad424ffc6b877a958d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0027_000-CK-KZ-jye.markers.yaml, hash: 'sha256:aa9fda89338927e333ee9905752acb9ea1a95ca0ac1ed3fb6f490a4aa86b83e7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0027_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 150
+  label: 太上老君外日用妙經
+  type: section
+  level: 1
+hash: sha256:09a81f76ddd8218c94c6e0d926f93fd1f717aa61d21c7252a4e9ee6b8ae4a7e3

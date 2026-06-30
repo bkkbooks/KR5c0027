@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5c0027/CK-KZ-jye/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 敬天地重日月懼國法依王道孝父母上謙讓下和睦好事行惡事止成人學破人斷高知危滿知溢靜常安儉常足愼無憂忍無辱去奢華務眞實掩人非揚人德行方便和鄰里親賢善遠聲色貧守分富施惠行平等休倚勢長克巳莫嫉妬少慳貪除狡猾逢寃解積人行許不違話有信念孤寡濟貧困救危難積陰德行慈惠休殺生聽忠言莫欺心依此行可超昇太上老君外日用妙經
+  hash: sha256:719e5cc35cccebd62cb4cb4717a32c3ea22d2c36c24c91e78a03f20a27cbfbf4
+  markers:
+  - {type: head, offset: 0, content: 太上老君外日用妙經, id: KR5c0027_CK-KZ-jye_000-h1, level: 1}
+metadata:
+  title: 太上老君外日用妙經
+  edition:
+    short: CK-KZ-jye
+  date: '2015-08-29 00:16:52.655098'
+  source:
+    repository: kanripo
+    path: KR5c0027/KR5c0027_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:bde2891e472bb6e51c89834c3ffff09a40fa9ac67c2d57ad424ffc6b877a958d

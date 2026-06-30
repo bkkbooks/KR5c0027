@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0027/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0027/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上老君外日用妙經
+  date: '2015-08-29 00:16:52.655098'
+  source:
+    repository: kanripo
+    path: KR5c0027
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0027_000-ZTDZ.yaml, hash: 'sha256:51827e336fe4afc3830412fdcd8912b133bb90ce63835b5860904f1f411dcb93'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0027_000-ZTDZ.markers.yaml, hash: 'sha256:e5ad6bbef57497d88f6365900c0cad543d58eef76c9ae159a944e56581a85ae4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0027_SJB_000-110400c
+    span:
+    - body
+    - 0
+    - 150
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:556585e0bdf6396056b84ba5089b0518a4895866a2014b62598b9bfa75e49e59
