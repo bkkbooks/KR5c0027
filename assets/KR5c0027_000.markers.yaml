@@ -42,6 +42,7 @@ markers:
       ', id: KR5c0027_krp_000-bkkkrnewl5}
   - {type: line-break, offset: 48, content: '', id: KR5c0027_HFL_000-001a06}
   - {type: indent, offset: 48, content: 　, id: KR5c0027_krp_000-bkkind5}
+  - {type: substitution, offset: 55, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: 'kr:newline', offset: 60, content: '
 
       ', id: KR5c0027_krp_000-bkkkrnewl6}
@@ -50,9 +51,11 @@ markers:
   - {type: variant, offset: 62, length: 1, content: 徳, CK-KZ: 德}
   - {type: variant, offset: 62, length: 1, content: 徳, CK-KZ-jye: 德}
   - {type: variant, offset: 62, length: 1, content: 徳, YP-C: 德}
+  - {type: substitution, offset: 62, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
   - {type: variant, offset: 67, length: 1, content: 隣, CK-KZ: 鄰}
   - {type: variant, offset: 67, length: 1, content: 隣, CK-KZ-jye: 鄰}
   - {type: variant, offset: 67, length: 1, content: 隣, YP-C: 鄰}
+  - {type: substitution, offset: 67, original: 隣, replacement: 鄰, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16534}}
   - {type: 'kr:newline', offset: 72, content: '
 
       ', id: KR5c0027_krp_000-bkkkrnewl7}
@@ -96,6 +99,7 @@ markers:
       ', id: KR5c0027_krp_000-bkkkrnewl13}
   - {type: line-break, offset: 132, content: '', id: KR5c0027_HFL_000-001b03}
   - {type: indent, offset: 132, content: 　, id: KR5c0027_krp_000-bkkind12}
+  - {type: substitution, offset: 140, original: 昇, replacement: 升, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16205}}
   - {type: 'kr:newline', offset: 141, content: '
 
       ', id: KR5c0027_krp_000-bkkkrnewl14}
@@ -122,4 +126,4 @@ markers:
 
       ', id: KR5c0027_krp_000-bkkkrnewl21}
   back: []
-hash: sha256:0bd8bfda050a68bb62566f05c487ec07768141c95cce17e363d393a4fed60453
+hash: sha256:cffa9ca8d0ef76fb58922fbd089861bdaea52134c0fb59457635fbc65018cc36
